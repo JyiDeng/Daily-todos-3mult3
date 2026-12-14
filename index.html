@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>每日九宫格任务</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main id="app" class="app-shell" aria-live="polite"></main>
+    <audio id="background-music"  loop preload="auto"></audio>
+    <button hidden id="music-toggle" class="music-toggle" type="button" aria-label="开启音乐" aria-pressed="false">♪</button>
+    <script defer src="./src/tasks.js"></script>
+    <script defer src="./src/streak.js"></script>
+    <script defer src="./src/storage.js"></script>
+    <script defer src="./src/app.js"></script>
+  </body>
+</html>

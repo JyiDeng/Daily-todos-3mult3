@@ -1,0 +1,8 @@
+data/
+*.mp3
+*.local.js
+daily-nine-grid-*.json
+daily-records*.json
+.env*
+.DS_Store
+node_modules/
